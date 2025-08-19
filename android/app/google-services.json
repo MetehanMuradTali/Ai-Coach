@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190394820583",
+    "project_id": "ai-coach-5c0ce",
+    "storage_bucket": "ai-coach-5c0ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190394820583:android:5c33dd6255acba94a7ff42",
+        "android_client_info": {
+          "package_name": "com.example.ai_coach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlRjEvJa8bD7_UHrcyqIlFPkN4vNYdA7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
